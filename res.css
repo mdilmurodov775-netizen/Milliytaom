@@ -1,0 +1,826 @@
+/* =====================================
+   MILLIY TAOMLAR — RESPONSIVE DESIGN
+===================================== */
+
+/* KATTA EKRANLAR */
+
+@media (min-width: 1600px) {
+  .container {
+    width: min(1400px, calc(100% - 100px));
+  }
+
+  .hero {
+    height: 780px;
+  }
+
+  .hero-content {
+    padding-top: 130px;
+  }
+
+  .food-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+  }
+
+  .food-image {
+    height: 230px;
+  }
+}
+
+/* NOUTBUKLAR */
+
+@media (max-width: 1200px) {
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  .nav-actions {
+    gap: 3px;
+  }
+
+  .nav-order {
+    padding: 11px 13px;
+  }
+
+  .food-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-grid {
+    gap: 55px;
+  }
+
+  .contact-grid {
+    gap: 40px;
+  }
+
+  .footer-main {
+    gap: 30px;
+  }
+}
+
+/* PLANSHTET */
+
+@media (max-width: 1024px) {
+  .navbar {
+    height: 75px;
+  }
+
+  .menu-toggle {
+    display: grid;
+    order: 3;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 75px;
+    left: 0;
+    right: 0;
+    padding: 20px 28px;
+    background: var(--paper);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-actions {
+    margin-left: auto;
+  }
+
+  .nav-order {
+    display: none;
+  }
+
+  .hero {
+    height: 630px;
+  }
+
+  .hero-content {
+    padding-top: 90px;
+  }
+
+  .food-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .category-feature-inner {
+    gap: 35px;
+  }
+
+  .about-grid {
+    gap: 40px;
+  }
+
+  .about-visual > img {
+    height: 420px;
+  }
+
+  .chef-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr 1.2fr;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+  }
+}
+
+/* KICHIK PLANSHTET */
+
+@media (max-width: 768px) {
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .section {
+    padding: 75px 0;
+  }
+
+  .announcement {
+    font-size: 9px;
+    padding: 0 10px;
+  }
+
+  .navbar {
+    gap: 10px;
+  }
+
+  .brand-mark {
+    width: 39px;
+    height: 39px;
+  }
+
+  .brand-copy strong {
+    font-size: 14px;
+  }
+
+  .nav-actions {
+    gap: 0;
+  }
+
+  .icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .hero {
+    height: 610px;
+    min-height: 580px;
+  }
+
+  .hero-shade {
+    background: linear-gradient(
+      90deg,
+      rgba(22,14,10,.92),
+      rgba(25,17,12,.65)
+    );
+  }
+
+  .hero-content {
+    padding-top: 85px;
+  }
+
+  .hero h1 {
+    font-size: clamp(45px, 8vw, 65px);
+  }
+
+  .hero-content > p {
+    font-size: 13px;
+    max-width: 420px;
+  }
+
+  .hero-stamp {
+    right: 7%;
+    bottom: 10%;
+    width: 85px;
+    height: 85px;
+  }
+
+  .hero-meta {
+    gap: 17px;
+    margin-top: 40px;
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(2,1fr);
+    gap: 22px 12px;
+  }
+
+  .trust-grid > div {
+    border: 0;
+    padding-left: 0;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .menu-toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .category-pills {
+    gap: 6px;
+  }
+
+  .category-pill {
+    padding: 8px 12px;
+    font-size: 10px;
+  }
+
+  .sort-wrap {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .food-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 13px;
+  }
+
+  .food-image {
+    height: 165px;
+  }
+
+  .food-info {
+    padding: 12px;
+  }
+
+  .food-info h3 {
+    font-size: 16px;
+  }
+
+  .food-info p {
+    font-size: 10px;
+  }
+
+  .category-feature-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .category-feature h2 {
+    font-size: 40px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .about-visual {
+    margin-left: 20px;
+  }
+
+  .about-visual > img {
+    height: 420px;
+  }
+
+  .chef-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .chef-card img {
+    height: 210px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: 200px 170px 170px;
+  }
+
+  .gallery-large {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .reservation-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+  }
+
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-summary {
+    order: -1;
+  }
+}
+
+/* TELEFONLAR */
+
+@media (max-width: 480px) {
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .announcement {
+    height: 32px;
+    font-size: 8px;
+    letter-spacing: 0;
+  }
+
+  .navbar {
+    height: 68px;
+  }
+
+  .nav-links {
+    top: 68px;
+  }
+
+  .brand {
+    gap: 7px;
+  }
+
+  .brand-mark {
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+  }
+
+  .brand-mark svg {
+    width: 18px;
+  }
+
+  .brand-copy strong {
+    font-size: 12px;
+  }
+
+  .brand-copy small {
+    font-size: 8px;
+  }
+
+  .nav-actions {
+    gap: 0;
+  }
+
+  .icon-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  #searchOpen {
+    display: none;
+  }
+
+  .hero {
+    height: 590px;
+    min-height: 560px;
+  }
+
+  .hero-content {
+    padding-top: 72px;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+    line-height: 1.15;
+    margin: 20px 0;
+  }
+
+  .hero-content > p {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-buttons .btn {
+    width: 205px;
+  }
+
+  .hero-meta {
+    gap: 12px;
+    margin-top: 35px;
+  }
+
+  .hero-meta strong {
+    font-size: 18px;
+  }
+
+  .hero-meta small {
+    font-size: 8px;
+  }
+
+  .hero-rating strong {
+    font-size: 14px;
+  }
+
+  .hero-stamp {
+    display: none;
+  }
+
+  .scroll-cue {
+    right: 12px;
+    bottom: 20px;
+  }
+
+  .trust-grid {
+    padding: 20px 0;
+    gap: 17px 8px;
+  }
+
+  .trust-grid svg {
+    width: 19px;
+  }
+
+  .trust-grid b {
+    font-size: 10px;
+  }
+
+  .trust-grid small {
+    font-size: 8px;
+  }
+
+  .section-heading h2,
+  .about-copy h2,
+  .contact-info h2 {
+    font-size: 34px;
+  }
+
+  .section-heading p {
+    font-size: 11px;
+  }
+
+  .category-pills {
+    width: 100%;
+  }
+
+  .category-pill {
+    padding: 7px 10px;
+    font-size: 9px;
+  }
+
+  .food-grid {
+    gap: 10px;
+  }
+
+  .food-image {
+    height: 135px;
+  }
+
+  .food-tag {
+    font-size: 8px;
+    top: 7px;
+    left: 7px;
+  }
+
+  .favorite-btn {
+    width: 27px;
+    height: 27px;
+    top: 7px;
+    right: 7px;
+  }
+
+  .food-info {
+    padding: 10px;
+  }
+
+  .food-info h3 {
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  .food-info p {
+    font-size: 9px;
+    min-height: 44px;
+  }
+
+  .food-price {
+    font-size: 11px;
+  }
+
+  .food-rating {
+    margin: 8px 0;
+    font-size: 9px;
+  }
+
+  .mini-btn {
+    width: 28px;
+    height: 28px;
+  }
+
+  .mini-btn svg {
+    width: 12px;
+  }
+
+  .food-actions {
+    gap: 3px;
+  }
+
+  .category-feature h2 {
+    font-size: 34px;
+  }
+
+  .category-feature p {
+    font-size: 11px;
+  }
+
+  .category-tiles {
+    gap: 9px;
+  }
+
+  .category-tile {
+    min-height: 135px;
+    padding: 13px;
+  }
+
+  .category-tile b {
+    font-size: 18px;
+  }
+
+  .about-visual {
+    padding: 0 25px 30px 0;
+  }
+
+  .about-visual > img {
+    height: 330px;
+  }
+
+  .about-small-img {
+    height: 125px;
+  }
+
+  .about-note {
+    left: -10px;
+    top: 20px;
+    padding: 10px 13px;
+  }
+
+  .about-note strong {
+    font-size: 17px;
+  }
+
+  .about-copy .lead {
+    font-size: 13px;
+  }
+
+  .about-copy > p:not(.lead) {
+    font-size: 11px;
+  }
+
+  .about-stats {
+    gap: 20px;
+  }
+
+  .about-stats b {
+    font-size: 24px;
+  }
+
+  .about-stats span {
+    font-size: 9px;
+  }
+
+  .chef-grid {
+    gap: 10px;
+  }
+
+  .chef-card img {
+    height: 160px;
+  }
+
+  .chef-card > div {
+    padding: 11px;
+  }
+
+  .chef-card h3 {
+    font-size: 16px;
+  }
+
+  .chef-card p {
+    font-size: 9px;
+    min-height: 45px;
+  }
+
+  .chef-card small {
+    font-size: 9px;
+  }
+
+  .gallery-grid {
+    grid-template-rows: 175px 145px 145px;
+    gap: 8px;
+  }
+
+  .gallery-item span {
+    font-size: 9px;
+    left: 9px;
+    bottom: 9px;
+  }
+
+  .reservation-band {
+    padding: 50px 0;
+  }
+
+  .reservation-band h2 {
+    font-size: 34px;
+  }
+
+  .reservation-band p {
+    font-size: 11px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 15px;
+  }
+
+  .footer-main h4 {
+    font-size: 14px;
+  }
+
+  .footer-main > div > a,
+  .footer-main > div > p {
+    font-size: 10px !important;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 7px;
+    font-size: 8px;
+  }
+
+  .drawer {
+    padding: 18px;
+  }
+
+  .modal {
+    padding: 10px;
+  }
+
+  .modal-card {
+    padding: 24px 18px;
+  }
+
+  .modal-card h2 {
+    font-size: 25px;
+  }
+
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-layout img {
+    height: 220px;
+    min-height: 220px;
+  }
+
+  .detail-copy {
+    padding: 24px 20px;
+  }
+
+  .detail-copy h2 {
+    font-size: 25px;
+  }
+
+  .toast-region {
+    right: 10px;
+    left: 10px;
+    bottom: 10px;
+  }
+}
+
+/* 375PX */
+
+@media (max-width: 375px) {
+  .container {
+    width: calc(100% - 22px);
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-meta {
+    gap: 8px;
+  }
+
+  .hero-meta small {
+    font-size: 7px;
+  }
+
+  .food-image {
+    height: 120px;
+  }
+
+  .food-info h3 {
+    font-size: 13px;
+  }
+
+  .food-price {
+    font-size: 10px;
+  }
+
+  .mini-btn {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+/* 320PX */
+
+@media (max-width: 340px) {
+  .brand-copy {
+    display: none;
+  }
+
+  .nav-actions {
+    margin-left: auto;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero-meta {
+    gap: 7px;
+  }
+
+  .hero-meta strong {
+    font-size: 15px;
+  }
+
+  .food-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .food-image {
+    height: 190px;
+  }
+
+  .food-info h3 {
+    font-size: 17px;
+  }
+
+  .food-info p {
+    min-height: auto;
+  }
+
+  .category-tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .tile-plov {
+    grid-column: auto;
+  }
+
+  .chef-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chef-card img {
+    height: 240px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(5,180px);
+  }
+
+  .gallery-large {
+    grid-column: auto;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+} 

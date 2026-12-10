@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17110e">
+  <meta name="description" content="MILLIY TAOMLAR — Andijon markazidagi o‘zbek milliy taomlari restorani.">
+  <title>MILLIY TAOMLAR — O‘zbekona ta’m</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./res.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> Andijon markazida — har kuni yangi ta’m va samimiy mehmondo‘stlik</div>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Asosiy navigatsiya">
+      <a class="brand" href="#home">
+        <span class="brand-mark"><i data-lucide="utensils-crossed"></i></span>
+        <span class="brand-copy"><strong>MILLIY</strong><small>TAOMLAR</small></span>
+      </a>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menyuni ochish"><i data-lucide="menu"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Bosh sahifa</a>
+        <a href="#menu">Taomlar</a>
+        <a href="#categories">Kategoriyalar</a>
+        <a href="#about">Biz haqimizda</a>
+        <a href="#chefs">Oshpazlar</a>
+        <a href="#gallery">Galereya</a>
+        <a href="#contact">Aloqa</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchOpen" aria-label="Qidiruv"><i data-lucide="search"></i></button>
+        <button class="icon-btn cart-trigger" id="cartOpen" aria-label="Savatcha"><i data-lucide="shopping-bag"></i><span class="cart-count" id="cartCount">0</span></button>
+        <button class="icon-btn" id="profileOpen" aria-label="Profil"><i data-lucide="user-round"></i></button>
+        <button class="icon-btn" id="themeToggle" aria-label="Rejimni almashtirish"><i data-lucide="moon"></i></button>
+        <a class="btn btn-gold nav-order" href="#menu">Buyurtma berish <i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <div class="eyebrow light"><span></span> ANDIJON • O‘ZBEKONA MEHMONDO‘STLIK</div>
+        <h1>O‘zbek milliy<br>taomlarining <em>haqiqiy</em><br>ta’mi!</h1>
+        <p>Avlodlardan avlodlarga o‘tgan retseptlar, saralangan masalliqlar va mehr bilan tayyorlangan dasturxon.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-gold" href="#menu">Menyuni ko‘rish <i data-lucide="arrow-right"></i></a>
+          <button class="btn btn-outline-light" id="heroOrder">Buyurtma berish <i data-lucide="shopping-bag"></i></button>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-rating"><span>★★★★★</span><strong>4.9/5</strong><small>Mehmonlarimiz bahosi</small></div>
+          <div class="hero-divider"></div>
+          <div><strong>50+</strong><small>Milliy taomlar</small></div>
+          <div class="hero-divider"></div>
+          <div><strong>100%</strong><small>Mehr bilan</small></div>
+        </div>
+      </div>
+      <div class="hero-stamp"><span>AN’ANA</span><b>✦</b><span>TA’M</span></div>
+      <a class="scroll-cue" href="#menu"><span></span> PASTGA TUSHING</a>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div><i data-lucide="leaf"></i><span><b>Saralangan masalliqlar</b><small>Har kuni yangi mahsulot</small></span></div>
+        <div><i data-lucide="chef-hat"></i><span><b>Usta oshpazlar</b><small>An’anaviy mahorat</small></span></div>
+        <div><i data-lucide="heart-handshake"></i><span><b>Samimiy xizmat</b><small>Har bir mehmon aziz</small></span></div>
+        <div><i data-lucide="clock-3"></i><span><b>Har kuni ochiq</b><small>10:00 — 23:00</small></span></div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span> DASTURXONIMIZDAN</div>
+            <h2>Sevimli <em>ta’mlaringiz</em></h2>
+            <p>Milliy merosimizning eng sara taomlari — bir dasturxonda.</p>
+          </div>
+          <a href="#categories" class="text-link">Kategoriyalar <i data-lucide="arrow-up-right"></i></a>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="category-pills" id="categoryFilters">
+            <button class="category-pill active" data-category="all">Barchasi</button>
+            <button class="category-pill" data-category="osh">Oshlar</button>
+            <button class="category-pill" data-category="meat">Go‘shtli</button>
+            <button class="category-pill" data-category="dough">Xamirli</button>
+            <button class="category-pill" data-category="soup">Sho‘rvalar</button>
+            <button class="category-pill" data-category="salad">Salatlar</button>
+            <button class="category-pill" data-category="dessert">Shirinliklar</button>
+            <button class="category-pill" data-category="drink">Ichimliklar</button>
+          </div>
+          <div class="sort-wrap">
+            <label for="sortSelect">Saralash</label>
+            <select id="sortSelect">
+              <option value="featured">Tavsiya etilgan</option>
+              <option value="popular">Eng mashhur</option>
+              <option value="low">Arzonidan</option>
+              <option value="high">Qimmatidan</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="search-panel" id="searchPanel">
+          <i data-lucide="search"></i>
+          <input id="menuSearch" type="search" placeholder="Taom nomini qidiring..." aria-label="Taom qidirish">
+          <button id="searchClose" aria-label="Qidiruvni yopish"><i data-lucide="x"></i></button>
+        </div>
+        <div class="results-line">
+          <span id="resultsCount">58 ta taom</span>
+          <span>Har bir luqmada — milliy an’ana</span>
+        </div>
+        <div class="food-grid" id="foodGrid" aria-live="polite"></div>
+        <div class="empty-state hidden" id="emptyState">
+          <i data-lucide="search-x"></i>
+          <h3>Taom topilmadi</h3>
+          <p>Boshqa nom bilan qidirib ko‘ring.</p>
+          <button class="btn btn-dark" id="resetSearch">Filtrlarni tozalash</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-feature section" id="categories">
+      <div class="container category-feature-inner">
+        <div>
+          <div class="eyebrow light"><span></span> HAR BIR DID UCHUN</div>
+          <h2>Ta’m tanlash —<br><em>sizning ixtiyoringizda.</em></h2>
+          <p>Yengil salatdan to‘yimli palovgacha. Dasturxonimizda har kim o‘ziga yoqqan ta’mni topadi.</p>
+          <a href="#menu" class="btn btn-gold">Barcha taomlar <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="category-tiles">
+          <a href="#menu" data-jump-category="osh" class="category-tile tile-plov"><span>01 / AN’ANAVIY</span><b>Palovlar</b><i data-lucide="arrow-up-right"></i></a>
+          <a href="#menu" data-jump-category="dough" class="category-tile tile-dough"><span>02 / UY TA’MI</span><b>Xamirli taomlar</b><i data-lucide="arrow-up-right"></i></a>
+          <a href="#menu" data-jump-category="meat" class="category-tile tile-meat"><span>03 / TO‘YIMLI</span><b>Go‘shtli taomlar</b><i data-lucide="arrow-up-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Shinam premium restoran interyeri" loading="lazy">
+          <div class="about-note"><strong>O‘zbekona</strong><span>mehmondo‘stlik</span><b>✦</b></div>
+          <div class="about-small-img"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=500&q=85" alt="Restoran dasturxoni" loading="lazy"></div>
+        </div>
+        <div class="about-copy">
+          <div class="eyebrow"><span></span> BIZ HAQIMIZDA</div>
+          <h2>Ta’m ortida —<br><em>bir tarix bor.</em></h2>
+          <p class="lead">MILLIY TAOMLAR — o‘zbek oshxonasining boy an’analarini zamonaviy mehmondo‘stlik bilan birlashtirgan maskan.</p>
+          <p>Har bir retseptga hurmat, har bir masalliqqa e’tibor va har bir mehmonga samimiyat bilan yondashamiz. Biz uchun dasturxon — shunchaki taom emas, yaqinlarni birlashtiradigan qadriyat.</p>
+          <div class="about-stats">
+            <div><b>12+</b><span>Yillik tajriba</span></div>
+            <div><b>58</b><span>Mazali tanlov</span></div>
+            <div><b>4.9</b><span>Mehmonlar bahosi</span></div>
+          </div>
+          <a href="#contact" class="text-link">Biz bilan tanishing <i data-lucide="arrow-up-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="chef-section section" id="chefs">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span> MAHORAT VA AN’ANA</div>
+            <h2>Ta’m ustalari — <em>oshpazlarimiz</em></h2>
+            <p>Har bir taom ortida tajriba, did va mehr mujassam.</p>
+          </div>
+        </div>
+        <div class="chef-grid">
+          <article class="chef-card"><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=85" alt="Bosh oshpaz Akmal Rahimov" loading="lazy"><div><span>BOSH OSHPAZ</span><h3>Akmal Rahimov</h3><p>O‘zbek palovi va an’anaviy qozon taomlari</p><small>18 yillik tajriba</small></div></article>
+          <article class="chef-card"><img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=700&q=85" alt="Oshpaz Dilnoza Karimova" loading="lazy"><div><span>SHIRINLIK USTASI</span><h3>Dilnoza Karimova</h3><p>Milliy shirinliklar va xamir mahsulotlari</p><small>12 yillik tajriba</small></div></article>
+          <article class="chef-card"><img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=700&q=85" alt="Oshpaz Sardor Ismoilov" loading="lazy"><div><span>ISSIQ TAOMLAR</span><h3>Sardor Ismoilov</h3><p>Go‘shtli taomlar va tandir mutaxassisi</p><small>14 yillik tajriba</small></div></article>
+          <article class="chef-card"><img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&w=700&q=85" alt="Oshpaz Madina Tursunova" loading="lazy"><div><span>SALAT VA GAZAKLAR</span><h3>Madina Tursunova</h3><p>Yengil taomlar va milliy gazaklar</p><small>9 yillik tajriba</small></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span> MUHITIMIZDAN LAVHALAR</div>
+            <h2>Ko‘zingiz bilan <em>his qiling.</em></h2>
+            <p>Har bir detalda milliy ruh va zamonaviy qulaylik.</p>
+          </div>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-large" data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=90"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85" alt="Restoran zalining interyeri" loading="lazy"><span>Restoran muhiti <i data-lucide="expand"></i></span></button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1600&q=90"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85" alt="Milliy taomlar dasturxoni" loading="lazy"><span>Dasturxon <i data-lucide="expand"></i></span></button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1600&q=90"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=700&q=85" alt="Restoran mehmonlari uchun joy" loading="lazy"><span>Mehmondo‘stlik <i data-lucide="expand"></i></span></button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1600&q=90"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=85" alt="Oshxona jarayoni" loading="lazy"><span>Oshxona <i data-lucide="expand"></i></span></button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=90"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=85" alt="Restoran ichki ko‘rinishi" loading="lazy"><span>Interyer <i data-lucide="expand"></i></span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation-band">
+      <div class="container reservation-inner">
+        <div>
+          <div class="eyebrow light"><span></span> SIZNI KUTAMIZ</div>
+          <h2>Yaxshi ta’m — yaxshi<br><em>lahzalar uchun.</em></h2>
+          <p>Yaqinlaringiz bilan unutilmas dasturxon atrofida jam bo‘ling.</p>
+        </div>
+        <a class="btn btn-gold" href="#contact">Stol band qilish <i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <div class="eyebrow"><span></span> BIZ BILAN BOG‘LANING</div>
+          <h2>Mehmonimiz <em>bo‘ling.</em></h2>
+          <p>Savollaringiz yoki takliflaringiz bormi? Biz bilan bog‘laning.</p>
+          <div class="contact-detail"><i data-lucide="map-pin"></i><div><b>Manzil</b><span>Andijon shahri, markaziy hudud, O‘zbekiston</span><small>Aniq ko‘cha manzili aniqlashtirilmoqda</small></div></div>
+          <div class="contact-detail"><i data-lucide="phone"></i><div><b>Telefon</b><span>Raqam keyinroq kiritiladi</span></div></div>
+          <div class="contact-detail"><i data-lucide="clock-3"></i><div><b>Ish vaqti</b><span>Har kuni: 10:00 — 23:00</span></div></div>
+          <div class="social-links">
+            <a href="#" aria-label="Telegram" class="social-placeholder"><i data-lucide="send"></i></a>
+            <a href="#" aria-label="Instagram" class="social-placeholder"><i data-lucide="instagram"></i></a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <div class="map-frame">
+            <iframe title="Andijon shahar markazi xaritasi" src="https://www.google.com/maps?q=Andijan%20city%20center%2C%20Uzbekistan&output=embed" loading="lazy"></iframe>
+            <span class="map-label"><i data-lucide="map-pin"></i> Andijon markazi</span>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <h3>Xabar qoldiring</h3>
+            <div class="form-row"><input name="name" placeholder="Ismingiz" required><input name="phone" placeholder="Telefon raqamingiz" required></div>
+            <textarea name="message" placeholder="Xabaringiz..." rows="3" required></textarea>
+            <button class="btn btn-dark" type="submit">Xabar yuborish <i data-lucide="arrow-right"></i></button>
+            <small>Demo: xabar ushbu sahifada tasdiqlanadi, serverga yuborilmaydi.</small>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#home"><span class="brand-mark"><i data-lucide="utensils-crossed"></i></span><span class="brand-copy"><strong>MILLIY</strong><small>TAOMLAR</small></span></a>
+        <p>O‘zbekona ta’m, samimiy mehmondo‘stlik va unutilmas dasturxon.</p>
+        <div class="social-links"><a href="#" class="social-placeholder" aria-label="Telegram"><i data-lucide="send"></i></a><a href="#" class="social-placeholder" aria-label="Instagram"><i data-lucide="instagram"></i></a></div>
+      </div>
+      <div><h4>Tezkor havolalar</h4><a href="#home">Bosh sahifa</a><a href="#menu">Taomlar menyusi</a><a href="#about">Biz haqimizda</a><a href="#chefs">Oshpazlar</a></div>
+      <div><h4>Kategoriyalar</h4><a href="#menu" data-footer-category="osh">Oshlar</a><a href="#menu" data-footer-category="meat">Go‘shtli taomlar</a><a href="#menu" data-footer-category="dough">Xamirli taomlar</a><a href="#menu" data-footer-category="dessert">Shirinliklar</a></div>
+      <div><h4>Bizning manzil</h4><p>Andijon shahri, markaziy hudud, O‘zbekiston</p><p>Har kuni 10:00 — 23:00</p><p>Telefon: keyinroq kiritiladi</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> MILLIY TAOMLAR. Barcha huquqlar himoyalangan.</span><span>Mehr bilan tayyorlangan <b>✦</b> Andijon, O‘zbekiston</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer cart-drawer" id="cartDrawer" aria-label="Savatcha">
+    <div class="drawer-head">
+      <div><span class="eyebrow"><span></span> SIZNING TANLOVINGIZ</span><h3>Savatcha <small id="cartSubtitle">(0 ta)</small></h3></div>
+      <button class="icon-btn close-overlay" aria-label="Yopish"><i data-lucide="x"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><i data-lucide="shopping-bag"></i><h4>Savatchangiz hozircha bo‘sh</h4><p>Menyudan yoqtirgan taomingizni tanlang.</p><button class="btn btn-dark" id="continueShopping">Menyuga qaytish</button></div>
+    <div class="cart-footer hidden" id="cartFooter"><div class="cart-total"><span>Jami summa</span><strong id="cartTotal">0 so‘m</strong></div><button class="btn btn-gold btn-block" id="checkoutOpen">Buyurtmani rasmiylashtirish <i data-lucide="arrow-right"></i></button></div>
+  </aside>
+
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-card modal-wide">
+      <button class="modal-close" data-close-modal aria-label="Yopish"><i data-lucide="x"></i></button>
+      <div class="modal-kicker">MILLIY TAOMLAR / BUYURTMA</div>
+      <h2 id="checkoutTitle">Buyurtmani <em>rasmiylashtirish</em></h2>
+      <div class="checkout-layout">
+        <form id="checkoutForm" class="stack-form">
+          <label>Ism familiya<input name="fullname" required minlength="3" placeholder="Ism familiyangiz"></label>
+          <label>Telefon raqam<input name="phone" required type="tel" pattern="[+0-9() -]{9,18}" placeholder="+998 90 123 45 67"></label>
+          <label>Yetkazib berish manzili<input name="address" required minlength="5" placeholder="Manzilingiz"></label>
+          <label>Buyurtma turi<select name="orderType" required><option value="delivery">Yetkazib berish</option><option value="pickup">Olib ketish</option><option value="dinein">Restoranda ovqatlanish</option></select></label>
+          <label>Qo‘shimcha izoh<textarea name="note" rows="3" placeholder="Ixtiyoriy"></textarea></label>
+          <button class="btn btn-gold btn-block" type="submit">Buyurtmani tasdiqlash <i data-lucide="check"></i></button>
+          <small class="form-note">Demo buyurtma: haqiqiy qabul qilish uchun server/API integratsiyasi kerak.</small>
+        </form>
+        <div class="checkout-summary"><h3>Buyurtmangiz</h3><div id="checkoutItems"></div><div class="summary-total"><span>Jami</span><b id="checkoutTotal">0 so‘m</b></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="authModal" role="dialog" aria-modal="true">
+    <div class="modal-card auth-card">
+      <button class="modal-close" data-close-modal aria-label="Yopish"><i data-lucide="x"></i></button>
+      <div class="modal-kicker">MILLIY TAOMLAR / MEHMON PROFILI</div>
+      <h2 id="authTitle">Xush kelibsiz</h2>
+      <div class="auth-tabs"><button class="active" data-auth-tab="login">Kirish</button><button data-auth-tab="register">Ro‘yxatdan o‘tish</button></div>
+      <form id="authForm" class="stack-form">
+        <div id="registerFields" class="hidden">
+          <label>Ism<input name="name" placeholder="Ismingiz"></label>
+          <label>Email<input name="email" type="email" placeholder="email@example.com"></label>
+          <label>Parolni tasdiqlang<input name="confirm" type="password" placeholder="Parolni takrorlang"></label>
+        </div>
+        <label>Telefon raqam<input name="phone" required placeholder="+998 90 123 45 67"></label>
+        <label>Parol<input name="password" required type="password" minlength="4" placeholder="Parolingiz"></label>
+        <button class="btn btn-gold btn-block" type="submit" id="authSubmit">Kirish</button>
+      </form>
+      <div class="profile-view hidden" id="profileView"></div>
+      <p class="security-note">Demo profil ma’lumotlari faqat ushbu brauzer LocalStorage xotirasida saqlanadi. Haqiqiy parol xavfsizligi uchun backend kerak.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="detailModal" role="dialog" aria-modal="true"><div class="modal-card detail-card"><button class="modal-close" data-close-modal aria-label="Yopish"><i data-lucide="x"></i></button><div id="detailContent"></div></div></div>
+  <div class="lightbox" id="lightbox"><button class="lightbox-close" aria-label="Yopish"><i data-lucide="x"></i></button><img id="lightboxImage" alt="Galereya rasmi"><p id="lightboxCaption"></p></div>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
